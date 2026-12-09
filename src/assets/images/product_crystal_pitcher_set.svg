@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg-pitcher" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFFDF8" />
+      <stop offset="100%" stop-color="#F3EAE0" />
+    </radialGradient>
+    <linearGradient id="gold-pitcher" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A6741D" />
+      <stop offset="50%" stop-color="#EAD07A" />
+      <stop offset="100%" stop-color="#9A6816" />
+    </linearGradient>
+    <linearGradient id="glass-pitcher" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#E5EDF5" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#D0DBE7" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bg-pitcher)" />
+  <ellipse cx="200" cy="342" rx="120" ry="12" fill="#D5C7B4" opacity="0.45" />
+
+  <!-- Crystal Pitcher (Left-Center) -->
+  <path d="M126 106 L186 106 L178 160 C198 184 210 222 204 268 C200 298 182 320 156 320 C130 320 112 298 108 268 C102 222 114 184 134 160 Z" fill="url(#glass-pitcher)" stroke="#B6C4D4" stroke-width="2" />
+  <!-- Pitcher Handle -->
+  <path d="M183 128 C218 128 228 168 214 206 C206 228 198 236 196 242" stroke="url(#gold-pitcher)" stroke-width="7" stroke-linecap="round" fill="none" />
+  <!-- Pitcher Gold Rim & Band -->
+  <ellipse cx="156" cy="106" rx="30" ry="7" fill="none" stroke="url(#gold-pitcher)" stroke-width="4" />
+  <path d="M114 212 C142 222 170 222 198 212 L196 232 C168 242 144 242 116 232 Z" fill="url(#gold-pitcher)" opacity="0.88" />
+  <!-- Pitcher Cut Stars -->
+  <path d="M135 266 L156 296 L177 266 L156 248 Z" stroke="#95A8BE" stroke-width="1.8" />
+  <ellipse cx="156" cy="322" rx="38" ry="7" fill="url(#glass-pitcher)" stroke="url(#gold-pitcher)" stroke-width="3" />
+
+  <!-- Matching Goblet 1 -->
+  <path d="M236 202 L294 202 L288 258 C286 274 276 282 265 282 C254 282 244 274 242 258 Z" fill="url(#glass-pitcher)" stroke="#B6C4D4" stroke-width="1.8" />
+  <path d="M237 210 C252 215 278 215 293 210 L292 222 C278 227 252 227 238 222 Z" fill="url(#gold-pitcher)" opacity="0.9" />
+  <ellipse cx="265" cy="202" rx="29" ry="5" fill="none" stroke="url(#gold-pitcher)" stroke-width="3" />
+  <line x1="265" y1="282" x2="265" y2="322" stroke="url(#gold-pitcher)" stroke-width="5" />
+  <ellipse cx="265" cy="324" rx="22" ry="5" fill="url(#glass-pitcher)" stroke="url(#gold-pitcher)" stroke-width="2.5" />
+
+  <!-- Matching Goblet 2 (Front Right) -->
+  <path d="M286 226 L336 226 L331 272 C329 286 320 292 311 292 C302 292 293 286 291 272 Z" fill="url(#glass-pitcher)" stroke="#B6C4D4" stroke-width="1.8" />
+  <path d="M287 233 C300 237 322 237 335 233 L334 244 C322 248 300 248 288 244 Z" fill="url(#gold-pitcher)" opacity="0.9" />
+  <ellipse cx="311" cy="226" rx="25" ry="4.5" fill="none" stroke="url(#gold-pitcher)" stroke-width="2.8" />
+  <line x1="311" y1="292" x2="311" y2="326" stroke="url(#gold-pitcher)" stroke-width="4.5" />
+  <ellipse cx="311" cy="328" rx="19" ry="4.5" fill="url(#glass-pitcher)" stroke="url(#gold-pitcher)" stroke-width="2.2" />
+</svg>

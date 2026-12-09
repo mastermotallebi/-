@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg-nut" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFFDF8" />
+      <stop offset="100%" stop-color="#F3EAE0" />
+    </radialGradient>
+    <linearGradient id="gold-nut" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A6741D" />
+      <stop offset="50%" stop-color="#EAD07A" />
+      <stop offset="100%" stop-color="#9A6816" />
+    </linearGradient>
+    <linearGradient id="glass-nut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96" />
+      <stop offset="60%" stop-color="#E4ECF4" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#CFD9E6" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bg-nut)" />
+  <ellipse cx="200" cy="340" rx="80" ry="11" fill="#D5C7B4" opacity="0.45" />
+
+  <!-- Pedestal Foot -->
+  <path d="M144 330 C156 312 178 306 200 306 C222 306 244 312 256 330 Z" fill="url(#glass-nut)" stroke="url(#gold-nut)" stroke-width="3" />
+  <ellipse cx="200" cy="330" rx="56" ry="8" fill="none" stroke="url(#gold-nut)" stroke-width="3.5" />
+
+  <!-- Faceted Stem -->
+  <path d="M186 306 L191 246 L209 246 L214 306 Z" fill="url(#glass-nut)" stroke="#B7C4D4" stroke-width="1.6" />
+  <ellipse cx="200" cy="276" rx="18" ry="10" fill="url(#glass-nut)" stroke="url(#gold-nut)" stroke-width="2.5" />
+
+  <!-- Bowl Body -->
+  <path d="M84 148 C84 218 134 252 200 252 C266 252 316 218 316 148 Z" fill="url(#glass-nut)" stroke="#B7C4D4" stroke-width="2" />
+
+  <!-- Gold Scalloped Rim Band -->
+  <path d="M84 148 Q100 132 116 148 Q132 132 148 148 Q164 132 180 148 Q196 132 212 148 Q228 132 244 148 Q260 132 276 148 Q292 132 316 148 L308 176 C272 192 128 192 92 176 Z" fill="url(#gold-nut)" opacity="0.92" />
+
+  <!-- Cut Crystal Diamond Grid -->
+  <path d="M110 184 L140 226 L170 184 L200 232 L230 184 L260 226 L290 184" stroke="#9BAEC2" stroke-width="1.8" />
+  <path d="M126 205 L165 240 L200 205 L235 240 L274 205" stroke="#B6C6D8" stroke-width="1.5" />
+
+  <!-- Raised Enamel Floral Medallion -->
+  <circle cx="200" cy="204" r="22" fill="#FFFDF8" fill-opacity="0.88" stroke="url(#gold-nut)" stroke-width="2.5" />
+  <circle cx="200" cy="204" r="7" fill="#B91C2E" />
+  <circle cx="190" cy="197" r="4" fill="#1E3A8A" />
+  <circle cx="210" cy="197" r="4" fill="#1E3A8A" />
+  <circle cx="192" cy="213" r="3.5" fill="#2F6F4E" />
+  <circle cx="208" cy="213" r="3.5" fill="#2F6F4E" />
+</svg>

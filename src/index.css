@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #b91c2e;
+  --brand-primary-hover: #991525;
+  --brand-primary-soft: rgba(185, 28, 46, 0.1);
+  --brand-secondary: #1e3a8a;
+  --brand-gold: #c59632;
+  --brand-background: #faf7f2;
+  --brand-surface: #ffffff;
+  --brand-surface-alt: #f3ece1;
+  --brand-text: #1c1917;
+  --brand-muted: #6b6257;
+  --brand-border: #e6ddd0;
+  --brand-dark: #1a1615;
+  --brand-dark-elevated: #26201e;
+}
+
+@layer base {
+  html {
+    font-family: "Vazirmatn", "IRANSansX", "Segoe UI", Tahoma, sans-serif;
+    background-color: var(--brand-background);
+    color: var(--brand-text);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--brand-background);
+    color: var(--brand-text);
+    overflow-x: clip;
+    margin: 0;
+  }
+
+  button,
+  a,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand-primary);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly inside horizontal product/story carousels */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Subtle diamond-cut crystal lattice pattern flanking the hero banner */
+.hero-geo-pattern {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(185, 28, 46, 0.08) 1px, transparent 0),
+    radial-gradient(circle at 12px 12px, rgba(197, 150, 50, 0.08) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Marquee keyframes for dual-row brand showcase */
+@keyframes marquee-ltr {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-rtl {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee-forward {
+  animation: marquee-ltr 36s linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marquee-rtl 40s linear infinite;
+}
+
+.marquee-paused .animate-marquee-forward,
+.marquee-paused .animate-marquee-reverse {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee-forward,
+  .animate-marquee-reverse {
+    animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

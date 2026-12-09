@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg-dec" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFFDF8" />
+      <stop offset="100%" stop-color="#F3EAE0" />
+    </radialGradient>
+    <linearGradient id="gold-dec" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A6741D" />
+      <stop offset="50%" stop-color="#EAD07A" />
+      <stop offset="100%" stop-color="#9A6816" />
+    </linearGradient>
+    <linearGradient id="ruby-dec" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C81D32" />
+      <stop offset="60%" stop-color="#991525" />
+      <stop offset="100%" stop-color="#6B0F1A" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bg-dec)" />
+  <ellipse cx="200" cy="346" rx="90" ry="11" fill="#D5C7B4" opacity="0.45" />
+
+  <!-- Crystal Stopper -->
+  <path d="M184 88 L200 58 L216 88 L207 112 L193 112 Z" fill="url(#ruby-dec)" stroke="url(#gold-dec)" stroke-width="2.8" />
+  <ellipse cx="200" cy="122" rx="22" ry="5" fill="none" stroke="url(#gold-dec)" stroke-width="3.5" />
+
+  <!-- Decanter Neck & Body -->
+  <path d="M184 122 L180 176 C140 198 124 236 132 276 C138 308 164 328 200 328 C236 328 262 308 268 276 C276 236 260 198 220 176 L216 122 Z" fill="url(#ruby-dec)" stroke="url(#gold-dec)" stroke-width="3" />
+
+  <!-- Gold Etched Medallion -->
+  <ellipse cx="200" cy="248" rx="42" ry="52" fill="#FFFDF8" fill-opacity="0.14" stroke="url(#gold-dec)" stroke-width="3" />
+  <path d="M200 214 C214 230 214 266 200 282 C186 266 186 230 200 214 Z" fill="none" stroke="url(#gold-dec)" stroke-width="2" />
+  <circle cx="200" cy="248" r="8" fill="url(#gold-dec)" />
+
+  <!-- Foot Base -->
+  <ellipse cx="200" cy="332" rx="46" ry="8" fill="#FFFDF8" fill-opacity="0.7" stroke="url(#gold-dec)" stroke-width="3.5" />
+</svg>

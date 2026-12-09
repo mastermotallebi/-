@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg-candle" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFFDF8" />
+      <stop offset="100%" stop-color="#F3EAE0" />
+    </radialGradient>
+    <linearGradient id="gold-candle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A6741D" />
+      <stop offset="50%" stop-color="#EAD07A" />
+      <stop offset="100%" stop-color="#9A6816" />
+    </linearGradient>
+    <linearGradient id="glass-candle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96" />
+      <stop offset="55%" stop-color="#E6EEF6" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#CFD9E5" stop-opacity="0.88" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bg-candle)" />
+  <ellipse cx="145" cy="340" rx="52" ry="9" fill="#D5C7B4" opacity="0.45" />
+  <ellipse cx="255" cy="340" rx="52" ry="9" fill="#D5C7B4" opacity="0.45" />
+
+  <!-- Candlestick Left -->
+  <path d="M104 334 C115 316 128 310 145 310 C162 310 175 316 186 334 Z" fill="url(#glass-candle)" stroke="url(#gold-candle)" stroke-width="3" />
+  <path d="M135 310 L139 175 L151 175 L155 310 Z" fill="url(#glass-candle)" stroke="#B6C4D4" stroke-width="1.6" />
+  <circle cx="145" cy="238" r="16" fill="url(#glass-candle)" stroke="url(#gold-candle)" stroke-width="3" />
+  <circle cx="145" cy="196" r="11" fill="url(#gold-candle)" />
+  <!-- Hurricane Globe -->
+  <path d="M114 114 C114 152 124 176 145 176 C166 176 176 152 176 114 Z" fill="url(#glass-candle)" stroke="url(#gold-candle)" stroke-width="2.5" />
+  <ellipse cx="145" cy="114" rx="31" ry="6" fill="none" stroke="url(#gold-candle)" stroke-width="3" />
+  <!-- Candle & Warm Flame -->
+  <rect x="139" y="128" width="12" height="36" rx="2" fill="#FFFDF8" stroke="#E5D8C5" stroke-width="1" />
+  <path d="M145 96 C150 106 151 116 145 122 C139 116 140 106 145 96 Z" fill="#E09F3E" />
+
+  <!-- Candlestick Right -->
+  <path d="M214 334 C225 316 238 310 255 310 C272 310 285 316 296 334 Z" fill="url(#glass-candle)" stroke="url(#gold-candle)" stroke-width="3" />
+  <path d="M245 310 L249 175 L261 175 L265 310 Z" fill="url(#glass-candle)" stroke="#B6C4D4" stroke-width="1.6" />
+  <circle cx="255" cy="238" r="16" fill="url(#glass-candle)" stroke="url(#gold-candle)" stroke-width="3" />
+  <circle cx="255" cy="196" r="11" fill="url(#gold-candle)" />
+  <path d="M224 114 C224 152 234 176 255 176 C276 176 286 152 286 114 Z" fill="url(#glass-candle)" stroke="url(#gold-candle)" stroke-width="2.5" />
+  <ellipse cx="255" cy="114" rx="31" ry="6" fill="none" stroke="url(#gold-candle)" stroke-width="3" />
+  <rect x="249" y="128" width="12" height="36" rx="2" fill="#FFFDF8" stroke="#E5D8C5" stroke-width="1" />
+  <path d="M255 96 C260 106 261 116 255 122 C249 116 250 106 255 96 Z" fill="#E09F3E" />
+</svg>
